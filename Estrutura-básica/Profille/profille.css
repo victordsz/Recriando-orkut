@@ -1,0 +1,49 @@
+header{
+    height: 80px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    cursor: auto !important;
+}
+
+.container{
+    margin-top: 100px;
+    border: 4px solid blue;
+    /* height: 100vh; o ajuste  não funciona */ 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+}
+
+.container :not(:first-child){
+    margin-top: 10px;
+
+}
+
+.photo,
+.description,
+.counter__friend,
+.counter__community{
+    border: 1px solid green;
+    width: 100%;
+    height: 300px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+
+.photo{
+    height: 500px;
+    border-top-right-radius: 60px
+}
+
+/* .description{ */
+    
+
+
+.counter__friend,
+.counter__community{
+    height: 600px;
+
+}

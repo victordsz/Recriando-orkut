@@ -1,0 +1,15 @@
+:root{
+
+    background-color: rgb(255, 179, 220);
+    font-family: 'segoe UI', Arial, Helvetica, sans-serif;
+}
+
+.orkut-font-color{
+    color: lab(54.76% 85.86 -19.49);
+
+}
+
+.orkut-button-bg{
+     background-color: rgb(247, 6, 167);
+     cursor: pointer;
+}
